@@ -27,7 +27,7 @@ export default function Info() {
               <p>4, allée du Peyrou</p>
               <p>34000 Montpellier</p>
               <p className="mt-2 text-[#F5ECD7]/40 text-xs">
-                Face au Promenade du Peyrou
+                Face à la Promenade du Peyrou
               </p>
             </div>
           </div>
